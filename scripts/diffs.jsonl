@@ -1,5 +1,3 @@
-{"fuente": "69", "fecha": "2026-10-11T17:50:49.389608+00:00", "diff": {"nuevos": [], "removidos": [], "cambios_estatus": []}}
-{"fuente": "69b", "fecha": "2026-10-11T17:50:49.389608+00:00", "diff": {"nuevos": [], "removidos": [], "cambios_estatus": []}}
 {"fuente": "69", "fecha": "2026-10-12T21:27:33.577150+00:00", "diff": {"nuevos": [], "removidos": [], "cambios_estatus": []}}
 {"fuente": "69b", "fecha": "2026-10-12T21:27:33.577150+00:00", "diff": {"nuevos": [], "removidos": [], "cambios_estatus": []}}
 {"fuente": "69", "fecha": "2026-10-13T19:37:37.175451+00:00", "diff": {"nuevos": [], "removidos": [], "cambios_estatus": []}}
@@ -118,3 +116,5 @@
 {"fuente": "69b", "fecha": "2026-12-10T03:48:50.015366+00:00", "diff": {"nuevos": [], "removidos": [], "cambios_estatus": []}}
 {"fuente": "69", "fecha": "2026-12-11T06:17:11.089429+00:00", "diff": {"nuevos": [], "removidos": [], "cambios_estatus": []}}
 {"fuente": "69b", "fecha": "2026-12-11T06:17:11.089429+00:00", "diff": {"nuevos": [], "removidos": [], "cambios_estatus": []}}
+{"fuente": "69", "fecha": "2026-12-12T06:14:15.662526+00:00", "diff": {"nuevos": [], "removidos": ["ABU061020TL3", "AGL410318FB2", "APR111018P46", "AULJ660509LS9", "BABC811002H42", "BAMH810306T39", "BEMG770323EY6", "BJO900116IZ6", "CAR100730PW7", "CAR151119RW8", "CAT090302CX6", "CDB810525DF2", "CLI070926IU2", "CME9507123M7", "CON0102231H1", "CORV870213GR8", "CUZR8507131E2", "DGC071123R38", "DPB1307095H6", "EAOR610608Q26", "ECB030428T58", "EIA220518TY2", "GAVA780906KF3", "GGA200619RT0", "HIG9701225L4", "HURG6305097M6", "ICX170321212", "INA650809UQ0", "LCD060718HJA", "LOGJ710902L5A", "MABC761008EM8", "MABL980415F54", "MACO850124267", "MALL560805NB1", "MASR930916U1A", "MECA7601313L7", "OEFE801130KZ4", "OWN150625H51", "PAGL9108208X6", "PCO161220HB8", "PDF061011JL5", "POCD711230PF9", "POHJ640414RQ3", "PYC100621RX9", "RAPA7206156T1", "ROBH630603K46", "ROFA910110JE8", "RUDK710209C68", "RUSM830123BA0", "SACM700815IV8", "SAJC770812KD8", "SCR190125G88", "SEF220926RF6", "SME200320849", "SSE1603019V5", "TEGN370404LX3", "TEI1903252T5", "TOBM871230JX2", "VAMJ6608201V4", "VATJ810708574", "VIHL620605914"], "cambios_estatus": []}}
+{"fuente": "69b", "fecha": "2026-12-12T06:14:15.662526+00:00", "diff": {"nuevos": [], "removidos": [], "cambios_estatus": []}}
