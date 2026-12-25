@@ -1,5 +1,3 @@
-{"fuente": "69", "fecha": "2026-10-25T16:55:30.902972+00:00", "diff": {"nuevos": [], "removidos": [], "cambios_estatus": []}}
-{"fuente": "69b", "fecha": "2026-10-25T16:55:30.902972+00:00", "diff": {"nuevos": [], "removidos": [], "cambios_estatus": []}}
 {"fuente": "69", "fecha": "2026-10-26T18:55:54.385366+00:00", "diff": {"nuevos": [], "removidos": [], "cambios_estatus": []}}
 {"fuente": "69b", "fecha": "2026-10-26T18:55:54.385366+00:00", "diff": {"nuevos": [], "removidos": [], "cambios_estatus": []}}
 {"fuente": "69", "fecha": "2026-10-27T18:28:18.186666+00:00", "diff": {"nuevos": [], "removidos": [], "cambios_estatus": []}}
@@ -118,3 +116,5 @@
 {"fuente": "69b", "fecha": "2026-12-23T19:25:21.638116+00:00", "diff": {"nuevos": [], "removidos": [], "cambios_estatus": []}}
 {"fuente": "69", "fecha": "2026-12-24T19:20:20.854467+00:00", "diff": {"nuevos": [], "removidos": ["AQL120801L14", "GAMB490108F17", "PGI190524A71"], "cambios_estatus": []}}
 {"fuente": "69b", "fecha": "2026-12-24T19:20:20.854467+00:00", "diff": {"nuevos": [], "removidos": [], "cambios_estatus": []}}
+{"fuente": "69", "fecha": "2026-12-25T19:07:19.199450+00:00", "diff": {"nuevos": [], "removidos": [], "cambios_estatus": []}}
+{"fuente": "69b", "fecha": "2026-12-25T19:07:19.199450+00:00", "diff": {"nuevos": [], "removidos": [], "cambios_estatus": []}}
